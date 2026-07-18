@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block title %}About | DevOps Portfolio App{% endblock %}
+
+{% block content %}
+<section class="page-section glass-panel">
+    <h1 class="page-title">About the Architecture</h1>
+    
+    <div class="content-block">
+        <h2>Flask Application</h2>
+        <p>Flask handles the application logic, routing, and dynamic data delivery. It is a micro web framework written in Python that provides a solid foundation without enforcing unnecessary dependencies.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Gunicorn WSGI Server</h2>
+        <p>Gunicorn (Green Unicorn) is a Python WSGI HTTP Server for UNIX. It acts as the bridge between the web server and our Flask application, translating HTTP requests into Python callable objects. It pre-forks worker processes to handle multiple concurrent requests efficiently.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Nginx Reverse Proxy</h2>
+        <p>Nginx is placed in front of Gunicorn. It serves as a highly efficient reverse proxy, managing incoming connections, serving static files directly to reduce load on the Python backend, handling SSL/TLS termination, and providing an extra layer of security.</p>
+    </div>
+
+    <div class="content-block">
+        <h2>Ubuntu Linux & Docker</h2>
+        <p>The entire stack is designed to be hosted on Ubuntu Linux, a reliable and ubiquitous OS for cloud environments. With Docker and Docker Compose, the deployment process is standardized, reproducible, and isolated.</p>
+    </div>
+</section>
+{% endblock %}

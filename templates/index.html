@@ -1,0 +1,86 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | DevOps Portfolio App{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section id="hero" class="hero-section glass-panel">
+    <div class="hero-content">
+        <h1>Welcome to the Future of <span class="typing-text"></span></h1>
+        <p class="subtitle">A complete, production-ready Flask web application demonstrating modern Python development and DevOps best practices.</p>
+        <div class="cta-buttons">
+            <a href="#features" class="btn btn-primary">Explore Features</a>
+            <a href="{{ url_for('about') }}" class="btn btn-secondary">Learn More</a>
+        </div>
+    </div>
+    <div class="hero-illustration">
+        <div class="server-rack">
+            <div class="server-node pulse"></div>
+            <div class="server-node active"></div>
+            <div class="server-node blink"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features-section">
+    <h2 class="section-title">Core Technologies</h2>
+    <div class="features-grid">
+        <div class="feature-card glass-card">
+            <h3>Python & Flask</h3>
+            <p>Modern backend built with Python 3.12+ and the lightweight, powerful Flask framework.</p>
+        </div>
+        <div class="feature-card glass-card">
+            <h3>Gunicorn & Nginx</h3>
+            <p>Production-grade WSGI server running behind a high-performance Nginx reverse proxy.</p>
+        </div>
+        <div class="feature-card glass-card">
+            <h3>Ubuntu Linux</h3>
+            <p>Deployed on rock-solid Linux architecture for maximum reliability and security.</p>
+        </div>
+        <div class="feature-card glass-card">
+            <h3>Docker Ready</h3>
+            <p>Containerized application ready to be spun up anywhere with Docker Compose.</p>
+        </div>
+        <div class="feature-card glass-card">
+            <h3>REST API</h3>
+            <p>Dynamic endpoints providing real-time server and application telemetry.</p>
+        </div>
+        <div class="feature-card glass-card">
+            <h3>Responsive UI</h3>
+            <p>Custom CSS, glassmorphism, and smooth animations adapting to any screen size.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Dashboard Section -->
+<section id="dashboard" class="dashboard-section glass-panel">
+    <h2 class="section-title">Live Server Dashboard</h2>
+    <div class="dashboard-grid">
+        <div class="dash-item"><span class="dash-label">Hostname</span><span id="dash-hostname" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">OS</span><span id="dash-os" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Python Version</span><span id="dash-python" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Flask Version</span><span id="dash-flask" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Current User</span><span id="dash-user" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Process ID</span><span id="dash-pid" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">CPU Count</span><span id="dash-cpu" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Memory Usage</span><span id="dash-memory" class="dash-value">Loading...</span></div>
+        <div class="dash-item"><span class="dash-label">Server Uptime</span><span id="dash-uptime" class="dash-value">Loading...</span></div>
+        <div class="dash-item full-width"><span class="dash-label">Current Time</span><span id="dash-time" class="dash-value">Loading...</span></div>
+    </div>
+</section>
+
+<!-- Architecture Section -->
+<section id="architecture" class="architecture-section">
+    <h2 class="section-title">Deployment Architecture</h2>
+    <div class="arch-diagram glass-card">
+        <div class="arch-node">Browser</div>
+        <div class="arch-arrow">↓</div>
+        <div class="arch-node nginx">Nginx Reverse Proxy</div>
+        <div class="arch-arrow">↓</div>
+        <div class="arch-node gunicorn">Gunicorn WSGI Server</div>
+        <div class="arch-arrow">↓</div>
+        <div class="arch-node flask">Flask Application</div>
+    </div>
+</section>
+{% endblock %}
